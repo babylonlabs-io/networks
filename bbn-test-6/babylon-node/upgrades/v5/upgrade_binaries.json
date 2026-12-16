@@ -1,0 +1,6 @@
+{
+    "binaries": {
+        "linux/amd64": "https://github.com/babylonlabs-io/babylon/releases/download/v5.0.1/babylon-testnet-5.0.1-linux-amd64",
+        "linux/arm64": "https://github.com/babylonlabs-io/babylon/releases/download/v5.0.1/babylon-testnet-5.0.1-linux-arm64"
+    }
+}
